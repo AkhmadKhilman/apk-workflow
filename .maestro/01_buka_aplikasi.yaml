@@ -1,0 +1,6 @@
+appId: com.example.workflow_apk
+name: Buka aplikasi
+---
+- launchApp
+- assertVisible: "CatatTugas"
+- assertVisible: "Belum ada tugas"
